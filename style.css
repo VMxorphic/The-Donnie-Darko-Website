@@ -1,0 +1,58 @@
+body{
+    background-color: #000;
+  
+}
+.movie-releases{
+    background-color: #000;
+    
+    display: flex;
+    gap: 10px;
+}
+.text-movie-releases{
+    margin-left: 5%;
+    gap:20px;
+    flex-wrap: wrap;
+    width: fit-content;
+   
+}
+
+.image-movie-releases{
+    width: fit-content;
+    flex-wrap: wrap;
+    margin-left: 35%;
+    margin-right: 100px;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+h1{
+    justify-content: center;
+    text-align: center;
+    color: #ffffff;
+
+}
+.movie-title{
+    font-size: 30px;
+    color: #fff;
+}
+h3{
+
+    color: #fff;
+}
+p{
+    color: #fff;
+}
